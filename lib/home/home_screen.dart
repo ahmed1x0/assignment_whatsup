@@ -11,7 +11,7 @@ class HomeScreen extends StatelessWidget {
     MessageModel(message: 'Hello Ahmed !'),
     MessageModel(message: 'Hello!', isSender: true),
     MessageModel(message: 'Hey! Have you ever thought about how random moments can sometimes turn into the best memories? It’s like the universe loves to surprise us when we least expect it!'),
-    MessageModel(message: 'what a Great Content Tp learn Flutter',image:AppImages.RouteImage),
+    MessageModel(message: 'what a Great Content Tp learn Flutter',image:AppImages.routeImage),
     MessageModel(message: 'what a Great Content Tp learn Flutter',isSender: true),
   ];
 
